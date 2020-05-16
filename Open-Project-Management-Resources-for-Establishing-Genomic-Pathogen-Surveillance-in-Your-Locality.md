@@ -21,3 +21,8 @@ This is the high-level [work breakdown structure] of this project:
 3. **Acquisition of equipment and reagents** - The work creating a bill of materials based on [lab-in-suitcase papers] and then selecting the best choice of best equipment and get it for the lowest price. Then getting everything in the Philippines.
 4. **Planning and running sequencing runs** - Creating and executing an operational system based on [lab-in-suitcase papers], documenting lessons learned and iterating.
 5. **Documentation and publishing of the resulting process and lessons learned** - share the project management collateral (and how to use it), playbooks, etc.
+
+Skill needed
+Virologists
+Nanopore lab
+Nanopore bioinformatics
