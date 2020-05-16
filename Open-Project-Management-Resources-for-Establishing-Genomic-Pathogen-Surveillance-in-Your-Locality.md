@@ -16,7 +16,8 @@ My project is to bring genomic pathogen surveillance to my city, Cebu, Philippin
 
 # How could you help?
 This is the high-level [work breakdown structure] of this project:
-1. Get funding
-2. Training
-3. Acquisition
-4. 
+1. **Get funding** - I'm focusing on sending proposals to the Department of Science and Technology of my country to fund this project for my city. Others could help look for funding for other localities.
+2. **Training** - [Masters of Pipettes \m/] and bioinformaticians need to be trained. These could be both from the manufacturers and the academics that create the library preparation and sequencing protocols, and design the bioinformatics pipelines.
+3. **Acquisition of equipment and reagents** - The work creating a bill of materials based on [lab-in-suitcase papers] and then selecting the best choice of best equipment and get it for the lowest price. Then getting everything in the Philippines.
+4. **Planning and running sequencing runs** - Creating and executing an operational system based on [lab-in-suitcase papers], documenting lessons learned and iterating.
+5. **Documentation and publishing of the resulting process and lessons learned** - share the project management collateral (and how to use it), playbooks, etc.
