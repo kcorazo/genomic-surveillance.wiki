@@ -1,6 +1,6 @@
 The SARS-CoV-2 pandemic has demonstrated how important pathogen data are for our lives and economies. Developed countries like the US and the UK make use of genomics to better understand the threat of both known and novel pathogens. With the new generation of low-cost sequencing devices, it is now possible for developing countries to sequence pathogens on-site. This ability has implications not only for local management of the SARS-CoV-2 pandemic, but also for security against other current and future threats.
 
-![](https://twitter.com/nanopore/status/1261235168393801729/photo/1)
+![](https://pbs.twimg.com/media/EYDOso6XQAg3VSU?format=jpg&name=large)
 _Figure 1. Screenshot from a webinar given by Dr. Ahmed Abd El Wahed of the University of Leipzig entitled “Nanopore sequencing: the missing puzzle piece in molecular identification” streamed on May 5, 2020. While a traditional sequencing lab costs hundreds of thousands of Euros, this lab-in-suitcase only costs around €8,000._
 
 # Why each developing country should have a genomic surveillance lab
