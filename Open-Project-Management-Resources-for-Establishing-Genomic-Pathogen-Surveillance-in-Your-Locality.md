@@ -1,5 +1,5 @@
 ## TLDR
-* Genomic surveillance is a standard in developed countries
+* Genomic surveillance is a standard in developed countries for facing epidemics
 * Low cost genomics now allows this to be brought to developing countries
 * There are sufficient papers on "lab-in-suitcase"
 * What's needed now is project execution
@@ -22,14 +22,14 @@ In the past, a sequencing lab would cost at least hundreds of thousands of Euros
 ## What the objective of this repository?
 My project is to bring genomic pathogen surveillance to my city, Cebu, Philippines. The lessons and project management collateral from this project would probably be useful for others who want to bring genomic surveillance to their own locality. I was a project manager during my corporate tech days, so I'll be using the framework of the PMBOK to document and share the output and lessons from this project.
 
-## How could you help and what will you learn?
-This is the high-level [work breakdown structure] of this project:
-0. **Project Management**
-1. **Get funding** - I'm focusing on sending proposals to the Department of Science and Technology of my country to fund this project for my city. Others could help look for funding for other localities. This is a hands-on way to learn the world of raising funds for science.
-2. **Training** - [Masters of Pipettes \m/] and bioinformaticians need to be trained. These could be both from the manufacturers and the academics that create the library preparation and sequencing protocols, and design the bioinformatics pipelines. In doing this, we will learn  
-3. **Acquisition of equipment and reagents** - The work creating a bill of materials based on [lab-in-suitcase papers] and then selecting the best choice of best equipment and get it for the lowest price. Then getting everything in the Philippines.
-4. **Planning and running sequencing runs** - Creating and executing an operational system based on [lab-in-suitcase papers], documenting lessons learned and iterating.
-5. **Documentation and publishing of the resulting process and lessons learned** - share the project management collateral (and how to use it), playbooks, etc.
+## How to help and what involvement will teach
+This is the high-level work breakdown structure of this project:
+1. **Get funding** - I'm focusing on sending proposals to the Department of Science and Technology of my country to fund this project for my city. Others could help look for funding for other localities. _This is a hands-on way to learn the world of raising funds for science._
+2. **Training** - [Masters of Pipettes \m/] and bioinformaticians need to be trained. These could be both from the manufacturers and the academics that create the library preparation and sequencing protocols, and design the bioinformatics pipelines. _In doing this, we will learn how to prepare and execute capability building, as well as familiarize ourselves with the tech and processes in Nanopore sequencing._
+3. **Acquisition of equipment and reagents** - The work creating a bill of materials based on [lab-in-suitcase papers] and then selecting the best choice of best equipment and get it for the lowest price. Then getting everything in the Philippines. _Hands-on procurement, negotiation and global logistics._
+4. **Planning and running sequencing runs** - Creating and executing an operational system based on [lab-in-suitcase papers], documenting lessons learned and iterating. _How to turn academic work into live system._
+5. **Documentation and publishing of the resulting process and lessons learned** - share the project management collateral (and how to use it), playbooks, etc. _Science communication._
+6. **Project Management** - The planning and execution of all these will be done using tools from the [Project Management Body of Knowledge](https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge). 
 
 What I'll be teaching:
 * Project Management
