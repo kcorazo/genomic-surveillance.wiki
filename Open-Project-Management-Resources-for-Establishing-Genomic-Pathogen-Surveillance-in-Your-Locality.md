@@ -19,8 +19,8 @@ RT-PCR tests is the appropriate tool for mass testing. However, to answer the qu
 ## Why this is now possible
 In the past, a sequencing lab would cost at least hundreds of thousands of Euros. Today, using the latest generation of sequencing technologies, a mobile “lab-in-suitcase” could be assembled for only €8,000 (Figure 1). The key innovation is the Oxford Nanopore MinION. Previously, sequencers cost at least $20,000 and need to be stored in a laboratory. The Oxford Nanopore MinION could be purchased for $1,000 and is small and sturdy enough to be carried on-site.
 
-## What the objective of this repository?
-My project is to bring genomic pathogen surveillance to my city, Cebu, Philippines. The lessons and project management collateral from this project would probably be useful for others who want to bring genomic surveillance to their own locality. I was a project manager during my corporate tech days, so I'll be using the framework of the PMBOK to document and share the output and lessons from this project.
+## The purpose of this repository
+My project is to bring genomic pathogen surveillance to my city, Cebu, Philippines. The lessons and project management collateral from this project would be useful for others who want to bring genomic surveillance to their own locality. I was a project manager during my corporate tech days, so I'll be using the framework of the PMBOK to document and share the output and lessons from this project.
 
 ## How to help and what involvement will teach
 This is the high-level work breakdown structure of this project:
@@ -30,6 +30,13 @@ This is the high-level work breakdown structure of this project:
 4. **Planning and running sequencing runs** - Creating and executing an operational system based on [lab-in-suitcase papers], documenting lessons learned and iterating. _How to turn academic work into live system._
 5. **Documentation and publishing of the resulting process and lessons learned** - share the project management collateral (and how to use it), playbooks, etc. _Science communication._
 6. **Project Management** - The planning and execution of all these will be done using tools from the [Project Management Body of Knowledge](https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge). 
+
+## Teams and skills needed
+1. Project Management
+This needs some organizational and communication skills. I'll teach the following tools and we will be using them:
+* Scope management: work breakdown structure
+* 
+
 
 What I'll be teaching:
 * Project Management
