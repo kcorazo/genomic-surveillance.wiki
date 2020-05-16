@@ -16,9 +16,7 @@ My project is to bring genomic pathogen surveillance to my city, Cebu, Philippin
 
 # How could you help?
 This is the high-level [work breakdown structure] of this project:
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
-4. And another item.
+1. Get funding
+2. Training
+3. Acquisition
+4. 
