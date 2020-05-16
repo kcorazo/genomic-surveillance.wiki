@@ -1,0 +1,14 @@
+The SARS-CoV-2 pandemic has demonstrated how important pathogen data are for our lives and economies. Developed countries like the US and the UK make use of genomics to better understand the threat of both known and novel pathogens. With the new generation of low-cost sequencing devices, it is now possible for developing countries to sequence pathogens on-site. This ability has implications not only for local management of the SARS-CoV-2 pandemic, but also for security against other current and future threats.
+
+![](https://twitter.com/nanopore/status/1261235168393801729/photo/1)
+_Figure 1. Screenshot from a webinar given by Dr. Ahmed Abd El Wahed of the University of Leipzig entitled “Nanopore sequencing: the missing puzzle piece in molecular identification” streamed on May 5, 2020. While a traditional sequencing lab costs hundreds of thousands of Euros, this lab-in-suitcase only costs around €8,000._
+
+# Why each developing country should have a genomic surveillance lab
+Once different countries lift their quarantines, and we see new cases, how do we know if they are from within Cebu or from outside? Should the government focus on border control or internal quarantine? Sequencing could answer this question. Once we have a vaccine, how should the authorities prioritize their administration? Genomics does not have all the answers, but it can help. If we see vaccine failures, how do we confirm if the cause is a new strain too genetically-divergent from the vaccine, or due to reversion to virulence of the vaccine itself?
+
+RT-PCR tests is the appropriate tool for mass testing. However, to answer the questions above, we would need a sequencing laboratory. Sequencing requires more technical training and each sequencing run takes longer than a standard RT-PCR test (24 hours or more vs as little as minutes). However, on top providing data to guide epidemic management, a sequencing lab could be used to identify pathogens, both known and novel, not only viral, but also bacterial and fungal. When the next outbreak happens, we do not need to wait for tests to be manufactured if we have a local sequencing kit. In terms of price per test, they are roughly the same at volume.
+
+# Why this is now possible
+In the past, a sequencing lab would cost at least hundreds of thousands of Euros. Today, using the latest generation of sequencing technologies, a mobile “lab-in-suitcase” could be assembled for only €8,000 (Figure 1). The key innovation is the Oxford Nanopore MinION. Previously, sequencers cost at least $20,000 and need to be stored in a laboratory. The Oxford Nanopore MinION could be purchased for $1,000 and is small and sturdy enough to be carried on-site.
+
+# What the objective of this repository?
