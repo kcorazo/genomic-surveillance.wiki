@@ -1,3 +1,9 @@
+* Genomic surveillance is a standard in developed countries
+* Low cost genomics now allows this to be brought to developing countries
+* There are sufficient papers on "lab-in-suitcase"
+* What's needed now is project execution
+* This project will produce open project management resources as we deliver a genomic pathogen surveillance mobile lab in Cebu City, Philippines
+
 The SARS-CoV-2 pandemic has demonstrated how important pathogen data are for our lives and economies. Developed countries like the US and the UK make use of genomics to better understand the threat of both known and novel pathogens. With the new generation of low-cost sequencing devices, it is now possible for developing countries to sequence pathogens on-site. This ability has implications not only for local management of the SARS-CoV-2 pandemic, but also for security against other current and future threats.
 
 ![](https://pbs.twimg.com/media/EYDOso6XQAg3VSU?format=jpg&name=large)
